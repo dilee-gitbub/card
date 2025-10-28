@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Business Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card-container">
+        <div class="card">
+            <div class="card-front">
+                <div class="character-container">
+                    <canvas id="characterCanvas" width="200" height="200"></canvas>
+                </div>
+                <div class="info">
+                    <h1 class="name">이다인</h1>
+                    <p class="occupation">IT전문서 에디터</p>
+                    <p class="intro">"6년차 에디터. 정성을 담아 책을 만듭니다."</p>
+                </div>
+                <button class="flip-btn" onclick="flipCard()">자세히 보기 →</button>
+            </div>
+            <div class="card-back">
+                <h2>연락처</h2>
+                <div class="contact-info">
+                    <p>📧 hong@example.com</p>
+                    <p>📱 010-1234-5678</p>
+                    <p>🌐 github.com/honggildong</p>
+                    <p>💼 Seoul, Korea</p>
+                </div>
+                <div class="skills">
+                    <h3>Skills</h3>
+                    <div class="skill-tags">
+                        <span class="tag">HTML/CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                    </div>
+                </div>
+                <button class="flip-btn" onclick="flipCard()">← 뒤로</button>
+            </div>
+        </div>
+        <button class="download-btn" onclick="downloadCard()">📥 명함 이미지로 저장</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
